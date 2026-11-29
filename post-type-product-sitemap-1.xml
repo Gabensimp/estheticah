@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="https://estheticah.me/wp-content/plugins/surerank/inc/sitemap/assets/sitemap.css?ver=1.11.2"?>
+<?xml-stylesheet type="text/xsl" href="https://estheticah.me/sitemap-stylesheet.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://estheticah.me/product/range/</loc>
+    <lastmod>2025-12-08T01:26:18+08:00</lastmod>
+    <image:image>
+      <image:loc>https://estheticah.me/wp-content/uploads/2025/12/FRANCES-range-300x450-1.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://estheticah.me/product/fire-and-steel/</loc>
+    <lastmod>2025-12-08T01:40:36+08:00</lastmod>
+    <image:image>
+      <image:loc>https://estheticah.me/wp-content/uploads/2025/12/FRANCES-fire-and-steel-300x450-1.jpg</image:loc>
+    </image:image>
+  </url>
+</urlset>
